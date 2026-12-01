@@ -1,0 +1,9 @@
+pipecat-ai
+livekit
+livekit-agents
+deepgram-sdk
+openai
+elevenlabs
+fastapi
+uvicorn
+python-dotenv
